@@ -1,13 +1,13 @@
 {
   "schema": 1,
-  "updated_at_utc": "2026-12-23T15:15:00+00:00",
-  "_comment": "Guncel uretim surumu 1.0.8+10 (23.12.2026 derlendi, GS_APP_VERSION=1.0.8+10 ile). NOT: GS_APP_VERSION eksik derlenen 1.0.8'ler kendini code=4 sanip 1.0.6'yi 'yeni surum' gosteriyordu; bu sururumde define eklendi. Play'de yayinda olan: 1.0.7+9; 1.0.8 yuklenince burasi 1.0.8+10 olacak. Yayinlama araci: tools/publish_updates_json.ps1 (dal MAIN).",
+  "updated_at_utc": "2026-12-23T16:35:00+00:00",
+  "_comment": "Play'de YAYINDA olan surum: 1.0.8+10 (ANR sikayetleri var; duzeltme 1.0.9+11 insada). Bu pointer simdilik Play'deki 1.0.8+10'u gosterir. 1.0.9+11 Play'e yuklenince latest_version_name/code guncellenmeli. GS_APP_VERSION define'i eksik derlenen surumler kendini code 4 sanip 1.0.6'yi 'yeni surum' gosteriyordu; derleme komutunda zorunlu.",
   "app": {
-    "latest_version_name": "1.0.7",
-    "latest_version_code": 9,
+    "latest_version_name": "1.0.8",
+    "latest_version_code": 10,
     "update_url": "https://play.google.com/store/apps/details?id=com.runbytestudio.globalscore",
-    "notes_tr": "Sürüm 1.0.7: Canlı Skor sekmesi ve takım formu/Performans sekmeleri, Vice Nights teması, 6 dil. Veri kaynağı CC0 açık veri (OpenFootball) + Bawler (CC BY 4.0) sonuçları; kesim 22.12.2026.",
-    "notes_en": "Version 1.0.7: Live tab, team form and Performance sections, Vice Nights theme, 6 languages. Data from CC0 open data (OpenFootball) + Bawler (CC BY 4.0) results; cut-off 22 Dec 2026."
+    "notes_tr": "Sürüm 1.0.8: CC0 açık veriye geçiş (OpenFootball + Bawler CC BY 4.0), canlı skor sekmesi kaldırıldı; fikstür, sonuç, tahmin ve puan durumu çalışmaya devam ediyor. Veri kesimi 22.12.2026.",
+    "notes_en": "Version 1.0.8: moved to CC0 open data (OpenFootball + Bawler CC BY 4.0); Live tab removed; fixtures, results, predictions and standings keep working. Data cut-off 22 Dec 2026."
   },
   "data": {
     "manifest_url": "https://github.com/stunmuffin/globalscore-data/releases/latest/download/manifest.json"
